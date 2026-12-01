@@ -1,12 +1,11 @@
 #!/usr/bin/python3
-"""Display states matching a name in a MySQL database."""
+"""Lists all states matching a name provided as an argument."""
 
 import MySQLdb
 import sys
 
 
-def main():
-    """Connect to MySQL and display states matching the given name."""
+if __name__ == "__main__":
     db = MySQLdb.connect(
         host="localhost",
         port=3306,
@@ -16,21 +15,15 @@ def main():
     )
 
     cur = db.cursor()
-
-    query = "SELECT * FROM states WHERE name = '{}' ORDER BY id ASC".format(
-        sys.argv[4]
+    cur.execute(
+        "SELECT * FROM states WHERE name = '{}' ORDER BY id ASC".format(
+            sys.argv[4]
+        )
     )
 
-    cur.execute(query)
-
     rows = cur.fetchall()
-
     for row in rows:
         print(row)
 
     cur.close()
     db.close()
-
-
-if __name__ == "__main__":
-    main()
