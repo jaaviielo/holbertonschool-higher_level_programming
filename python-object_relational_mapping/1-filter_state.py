@@ -1,11 +1,10 @@
 #!/usr/bin/python3
-"""Lists all states starting with N from the database."""
+"""Lists all states starting with N from a MySQL database."""
 
 import MySQLdb
 import sys
 
 
-if __name__ == "__main__":
     db = MySQLdb.connect(
         host="localhost",
         port=3306,
@@ -24,3 +23,5 @@ if __name__ == "__main__":
 
     cursor.close()
     db.close()
+
+if __name__ == "__main__":
