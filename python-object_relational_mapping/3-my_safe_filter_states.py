@@ -1,9 +1,12 @@
 #!/usr/bin/python3
+"""Safely filter states by name from a MySQL database."""
+
 import MySQLdb
 import sys
 
 
 def filter_states():
+    """Display states matching the provided name."""
     db = MySQLdb.connect(
         host="localhost",
         port=3306,
