@@ -14,4 +14,6 @@ model_state.py: a python file that contains the class definition of a State and 
 
 7-model_state_fetch_all.py:script that lists all State objects from the database hbtn_0e_6_usa.
 
+8-model_state_fetch_first.py: script that prints the first State object from the database hbtn_0e_6_usa.
+
 
