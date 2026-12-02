@@ -24,4 +24,6 @@ model_state.py: a python file that contains the class definition of a State and 
 
 12-model_state_update_id_2.py: script that changes the name of a State object from the database hbtn_0e_6_usa.
 
+13-model_state_delete_a.py: script that deletes all State objects with a name containing the letter a from the database hbtn_0e_6_usa.
+
 
