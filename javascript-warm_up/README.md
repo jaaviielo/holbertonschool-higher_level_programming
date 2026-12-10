@@ -2,4 +2,6 @@
 
 1-multi_languages.js: prints three  lines about different coding languages.
 
+2-arguments.js: prints a message depending of the number of arguments passed (process.argv).
+
 
