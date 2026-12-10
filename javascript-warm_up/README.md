@@ -8,4 +8,6 @@
 
 4-concat.js: creates a sentence with two arguments.
 
+5-to_integer.js: converts first argument to an integer.
+
 
