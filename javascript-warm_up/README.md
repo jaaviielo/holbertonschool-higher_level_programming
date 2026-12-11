@@ -16,18 +16,6 @@
 
 8-square.js: script that prints a square.
 
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
-
-8-square.js: script that prints a square.
+9-add.js: script that prints the addition of 2 integers.
 
 
