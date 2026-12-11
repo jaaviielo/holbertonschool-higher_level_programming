@@ -12,4 +12,6 @@
 
 6-multi_languages_loop.js: prints 3 lines: (like 1-multi_languages.js) but by using an array of string and a loop.
 
+7-multi__c.js:  script that prints x times "C is fun".
+
 
