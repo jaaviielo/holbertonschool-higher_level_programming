@@ -6,4 +6,6 @@
 
 3-script.js: a JavaScript script that toggles the class of the header element when the user clicks on the tag id toggle_header.
 
+4-script.js: javaScript script that adds a li element to a list when the user clicks on the element with id add_item.
+
 
