@@ -24,4 +24,4 @@
 
 12-object.js: update a given script to replace value 12 with 89.
 
-
+13-add.js: a function that returns the addition of 2 integers the function must be visible from outside,
