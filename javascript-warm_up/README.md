@@ -20,4 +20,6 @@
 
 10-factorial.js: script that computes and prints a factorial.
 
+11-second_biggest.js: script that searches the second biggest integer in the list of arguments.
+
 
