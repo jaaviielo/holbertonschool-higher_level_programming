@@ -12,4 +12,6 @@
 
 6-script.js: a JavaScript script that fetches the character name from this URL: https://swapi-api.hbtn.io/api/people/5/?format=json.
 
+7-script.js: a JavaScript script that fetches and lists the title for all movies by using this URL: https://swapi-api.hbtn.io/api/films/?format=json.
+
 
