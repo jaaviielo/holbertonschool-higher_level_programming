@@ -14,4 +14,20 @@
 
 7-multi__c.js:  script that prints x times "C is fun".
 
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
+8-square.js: script that prints a square.
+
 
