@@ -22,4 +22,6 @@
 
 11-second_biggest.js: script that searches the second biggest integer in the list of arguments.
 
+12-object.js: update a given script to replace value 12 with 89.
+
 
