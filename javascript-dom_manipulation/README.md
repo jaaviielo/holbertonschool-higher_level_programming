@@ -8,4 +8,6 @@
 
 4-script.js: javaScript script that adds a li element to a list when the user clicks on the element with id add_item.
 
+5-script.js: a JavaScript script that updates the text of the header element to New Header!!! when the user clicks on the element with id update_header.
+
 
