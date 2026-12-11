@@ -18,4 +18,6 @@
 
 9-add.js: script that prints the addition of 2 integers.
 
+10-factorial.js: script that computes and prints a factorial.
+
 
