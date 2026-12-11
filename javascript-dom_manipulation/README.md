@@ -14,4 +14,4 @@
 
 7-script.js: a JavaScript script that fetches and lists the title for all movies by using this URL: https://swapi-api.hbtn.io/api/films/?format=json.
 
-
+8-script.js: a JavaScript script that fetches from https://hellosalut.stefanbohacek.com/?lang=fr and displays the value of hello from that fetch in the HTML element with id hello.
